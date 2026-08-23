@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME Wiki Oficial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="main-header">
+            <button id="sidebarToggle" class="icon-btn" aria-label="Abrir menu">☰</button>
+            <div class="brand-group">
+                <div class="brand-mark">PRIME</div>
+                <div class="brand-subtitle">Wiki Oficial</div>
+            </div>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                <img id="themeIcon" src="imagens/background/lua.png" alt="Tema" />
+                <span id="themeText">Escuro</span>
+            </button>
+        </header>
+
+        <aside id="sidebar" class="sidebar" aria-hidden="true">
+            <div class="sidebar-head">
+                <div>
+                    <div class="sidebar-title">Menu PRIME</div>
+                    <div class="sidebar-subtitle">Acesso rápido</div>
+                </div>
+                <button id="sidebarClose" class="icon-btn sidebar-close" aria-label="Fechar menu">×</button>
+            </div>
+            <nav id="sidebarNav" class="sidebar-nav"></nav>
+            <div class="sidebar-footer">Todas as páginas em um clique.</div>
+        </aside>
+        <div id="sidebarOverlay" class="overlay"></div>
+
+        <main class="main-content">
+            <section class="hero-panel">
+                <div class="hero-copy">
+                    <span class="hero-label">Entrada Oficial</span>
+                    <h1>PRIME Wiki — Tudo sobre o universo PRIME</h1>
+                    <p class="hero-description">Explore guias, rankings e gerenciamento de conta com o visual inspirado no estilo Roblox. Use o menu lateral para acessar login, registro, rankings e download.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="paginas/login.html">Entrar</a>
+                        <a class="btn btn-secondary" href="paginas/registrar.html">Registrar</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-intro">
+                    <h2 class="section-title">Conteúdo Principal</h2>
+                    <p>Encontre rapidamente tudo sobre classes, itens, mutações, mapas, chefes e comunidade.</p>
+                </div>
+                <div class="content-grid">
+                    
+                    
+                    <div class="content-cell"><span class="cell-icon">🎒</span><span class="cell-label">Itens & Loot</span></div>
+                    
+                    <div class="content-cell"><span class="cell-icon">🗺️</span><span class="cell-label">Zonas / Mapas</span></div>
+                    <a class="content-cell enemy-trigger" href="paginas/inimigos.html" aria-label="Abrir página de inimigos">
+                        <span class="cell-icon">👹</span>
+                        <span class="cell-label">Inimigos</span>
+                    </a>
+                    <div class="content-cell"><span class="cell-icon">👑</span><span class="cell-label">Chefes</span></div>
+                    <button type="button" class="content-cell history-trigger" aria-label="Abrir história do PRIME">
+                        <span class="cell-icon">📜</span>
+                        <span class="cell-label">História</span>
+                    </button>
+                    
+                    <div class="content-cell"><span class="cell-icon">👥</span><span class="cell-label">Comunidade</span></div>
+                </div>
+            </section>
+
+            <section class="section-block about-panel">
+                <h2 class="section-title">Sobre o PRIME</h2>
+                <div class="about-text">
+                    <strong>PRIME</strong> é um RPG de ação e sobrevivência tática com elementos gerados proceduralmente.
+                    Você assume o papel de sobreviventes em um mundo pós-colapso tecnológico, enfrentando anomalias, facções rivais e buscando a energia <strong>Prime</strong>.
+                </div>
+                <div class="about-text about-highlight">
+                    Conecte-se com a comunidade, acesse rankings de tempo reais e atualize seu perfil em uma interface moderna inspirada em Roblox.
+                </div>
+            </section>
+
+            <section class="section-block community-panel">
+                <h2 class="section-title">Comunidade da Wiki</h2>
+                <div class="community-grid">
+                    <div class="community-card">
+                        <div class="card-title">📝 Quer contribuir?</div>
+                        <div class="card-desc">Crie uma conta e ajude a expandir a base de dados de anomalias, armas e estratégias.</div>
+                    </div>
+                    <div class="community-card">
+                        <div class="card-title">❓ Precisa de ajuda?</div>
+                        <div class="card-desc">Acesse o menu lateral para login, registro, rankings e download.</div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div class="story-modal-overlay" id="storyModalOverlay" aria-hidden="true">
+        <div class="story-modal" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle">
+            <button type="button" class="story-modal-close" aria-label="Fechar">×</button>
+            <div class="story-modal-content">
+                <div class="story-modal-copy">
+                    <h3 id="storyModalTitle">Prime Sad Story</h3>
+                    <p>Prime Sad Story
+CENARIO E PASSADO
+Em um mundo onde nunca deu certo, pois a ganância humana é maior que o bom
+senso, mantendo o mundo sem avanços, e toda individualidade é soberana, não tem
+rei neste mundo, nem um governante ou alguém para botar ordem no mundo, então
+pessoas de todo mundo procuram estar no topo do mundo, em uma parte das terras,
+existe uma coroa que possui todo poder e autoridade para decidir o destino da
+humanidade, mas vai depender de quem vai ter esse poder tão cobiçado.
+HISTÓRIA ATUAL
+Um jovem explorador procurar o poder dessa coroa para mudar o mundo, dependendo
+de suas escolhas, pode ser boas ou más intenções. Sem passado, mas com ambição
+de mudar o mundo. Entretando, existem outros com a mesma mentalidade
+EXPLICAÇÕES E LIÇÕES DE MORAIS
+O jogo e sua história exploram a ideia do sistema moral e como decisões importam na
+realidade também. A história por trás conta como a humanidade precisa de uma
+liderança genuína e de boas intenções para humanidade avançar como um todo.
+Assim dando várias lições de uma forma mais intelectual e ficcional para os
+consumidores, esse sendo o objetivo principal</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const storyTrigger = document.querySelector('.history-trigger');
+            const storyOverlay = document.getElementById('storyModalOverlay');
+            const storyCloseButton = document.querySelector('.story-modal-close');
+
+            if (storyTrigger && storyOverlay && storyCloseButton) {
+                const openStoryModal = () => {
+                    storyOverlay.classList.add('visible');
+                    storyOverlay.setAttribute('aria-hidden', 'false');
+                };
+
+                const closeStoryModal = () => {
+                    storyOverlay.classList.remove('visible');
+                    storyOverlay.setAttribute('aria-hidden', 'true');
+                };
+
+                storyTrigger.addEventListener('click', openStoryModal);
+                storyCloseButton.addEventListener('click', closeStoryModal);
+                storyOverlay.addEventListener('click', (event) => {
+                    if (event.target === storyOverlay) closeStoryModal();
+                });
+                document.addEventListener('keydown', (event) => {
+                    if (event.key === 'Escape') {
+                        closeStoryModal();
+                    }
+                });
+            }
+        });
+    </script>
+
+    <script src="scripts/site.js" defer></script>
+</body>
+</html>

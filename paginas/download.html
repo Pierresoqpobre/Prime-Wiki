@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download - PRIME Wiki</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="main-header">
+            <button id="sidebarToggle" class="icon-btn" aria-label="Abrir menu">☰</button>
+            <div class="brand-group">
+                <div class="brand-mark">PRIME</div>
+                <div class="brand-subtitle">Download</div>
+            </div>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                <img id="themeIcon" src="../imagens/background/lua.png" alt="Tema" />
+                <span id="themeText">Escuro</span>
+            </button>
+        </header>
+
+        <aside id="sidebar" class="sidebar" aria-hidden="true">
+            <div class="sidebar-head">
+                <div>
+                    <div class="sidebar-title">Menu PRIME</div>
+                    <div class="sidebar-subtitle">Acesso rápido</div>
+                </div>
+                <button id="sidebarClose" class="icon-btn sidebar-close" aria-label="Fechar menu">×</button>
+            </div>
+            <nav id="sidebarNav" class="sidebar-nav"></nav>
+            <div class="sidebar-footer">Todas as páginas em um clique.</div>
+        </aside>
+        <div id="sidebarOverlay" class="overlay"></div>
+
+        <main class="main-content page-form">
+            <section class="auth-panel">
+                <div class="auth-badge">Download</div>
+                <h1>Download Automático</h1>
+                <p>O arquivo será baixado automaticamente. Caso não inicie, use o botão abaixo.</p>
+                <a class="btn btn-primary" id="downloadLink" href="../download/primer.zip">Baixar ZIP</a>
+                <p class="auth-note">Se o download não iniciar, recarregue a página.</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="../scripts/site.js" defer></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            const downloadUrl = '../download/primer.zip';
+            const link = document.getElementById('downloadLink');
+            if (link) {
+                link.href = downloadUrl;
+            }
+            const auto = document.createElement('a');
+            auto.href = downloadUrl;
+            auto.download = 'primer.zip';
+            auto.style.display = 'none';
+            document.body.appendChild(auto);
+            setTimeout(() => auto.click(), 400);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PRIME Wiki</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="main-header">
+            <button id="sidebarToggle" class="icon-btn" aria-label="Abrir menu">☰</button>
+            <div class="brand-group">
+                <div class="brand-mark">PRIME</div>
+                <div class="brand-subtitle">Login</div>
+            </div>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                <img id="themeIcon" src="../imagens/background/lua.png" alt="Tema" />
+                <span id="themeText">Escuro</span>
+            </button>
+        </header>
+
+        <aside id="sidebar" class="sidebar" aria-hidden="true">
+            <div class="sidebar-head">
+                <div>
+                    <div class="sidebar-title">Menu PRIME</div>
+                    <div class="sidebar-subtitle">Acesso rápido</div>
+                </div>
+                <button id="sidebarClose" class="icon-btn sidebar-close" aria-label="Fechar menu">×</button>
+            </div>
+            <nav id="sidebarNav" class="sidebar-nav"></nav>
+            <div class="sidebar-footer">Todas as páginas em um clique.</div>
+        </aside>
+        <div id="sidebarOverlay" class="overlay"></div>
+
+        <main class="main-content page-form">
+            <section class="auth-panel">
+                <div class="auth-badge">Login</div>
+                <h1>Faça seu login</h1>
+                <p>Use seu usuário ou email e senha para entrar.</p>
+                <form id="loginForm" class="auth-form">
+                    <label>Usuário ou Email
+                        <input name="identifier" type="text" placeholder="Usuário ou email" required>
+                    </label>
+                    <label>Senha
+                        <input name="senha" type="password" placeholder="Senha" required>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                    <div class="form-message" id="loginMessage"></div>
+                </form>
+                <p class="auth-note">Ainda não tem conta? <a href="registrar.html">Registre-se agora</a></p>
+            </section>
+        </main>
+    </div>
+
+    <script src="../scripts/site.js" defer></script>
+    <script src="../scripts/scriptdelogin.js" defer></script>
+</body>
+</html>
